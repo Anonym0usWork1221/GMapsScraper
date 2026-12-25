@@ -1,23 +1,4 @@
 <!-- ============================= SPONSOR ============================= -->
-<div align="center">
-
-<a href="https://www.coreclaw.com/?utm_source=github&utm_medium=referral&utm_campaign=Anony&utm_term=&utm_id=Anony">
-  <img src="README_ASSETS/sponsor.jpg" alt="CoreClaw — Turn Google Maps Data Into Real Business Leads" width="100%" />
-</a>
-
-<h2>🚀 Sponsored by <a href="https://www.coreclaw.com/?utm_source=github&utm_medium=referral&utm_campaign=Anony&utm_term=&utm_id=Anony">CoreClaw</a></h2>
-
-<p><strong>Turn Google Maps Data Into Real Business Leads</strong><br/>
-Find websites, emails, and business contacts from Google Maps — in minutes, not hours.</p>
-
-<a href="https://www.coreclaw.com/?utm_source=github&utm_medium=referral&utm_campaign=Anony&utm_term=&utm_id=Anony">
-  <img src="https://img.shields.io/badge/Get%201%2C000%20Free%20Leads%20%E2%86%92-2563EB?style=for-the-badge&labelColor=0B1F4D" alt="Get 1,000 free leads" />
-</a>
-
-<br/>
-<sub>Sponsored placement · CoreClaw is an independent product</sub>
-
-</div>
 
 <hr/>
 
