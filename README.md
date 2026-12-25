@@ -32,7 +32,6 @@ If you find any bug or a function that stopped working, feel free to open an iss
 
  *  Launch Date   : 2023/08/16
  *  Updated Date   : 2024/02/05
- *  Author : **__Abdul Moez__**
  *  Version : 0.3b
  *  Repository  : https://github.com/Anonym0usWork1221/GMapsScraper
  *  [Documentation](https://github.com/Anonym0usWork1221/GMapsScraper#gmapsscraper-documentation)
@@ -240,7 +239,7 @@ If you encounter any issues while using the `GMapsScraper` tool, consider the fo
 ## 8. Conclusion <a name="conclusion"></a>
 The `GMapsScraper` tool offers a convenient way to extract data from Google Maps search results using efficient algorithms and multiple threads. By following the instructions in this documentation, you can harness the power of this tool to gather valuable location-based information for your projects.
 
-For additional assistance or inquiries, feel free to reach out to the tool's author, **_Abdul Moez_**.
+For additional assistance or inquiries, feel free to reach out.
 
 Thank you for using the `GMapsScraper` tool!
 
